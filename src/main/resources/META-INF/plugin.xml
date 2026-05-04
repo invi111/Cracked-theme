@@ -9,7 +9,8 @@
     <resource-bundle>messages.MyBundle</resource-bundle>
 
     <extensions defaultExtensionNs="com.intellij">
-        <toolWindow factoryClass="com.github.revel111.crackedtheme.toolWindow.MyToolWindowFactory" id="MyToolWindow"/>
-        <postStartupActivity implementation="com.github.revel111.crackedtheme.startup.MyProjectActivity" />
+<!--        <toolWindow factoryClass="com.github.revel111.crackedtheme.toolWindow.MyToolWindowFactory" id="MyToolWindow"/>-->
+<!--        <postStartupActivity implementation="com.github.revel111.crackedtheme.startup.MyProjectActivity" />-->
+        <themeProvider id="com.github.revel111.crackedtheme" path="/theme/crackedtheme.theme.json"/>
     </extensions>
 </idea-plugin>

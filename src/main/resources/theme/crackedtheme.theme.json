@@ -1,0 +1,459 @@
+{
+  "name": "Cracked theme",
+  "dark": true,
+  "author": "revel111",
+  "colors": {
+    "background": "#050609",
+    "background-secondary": "#141414",
+    "background-selection": "#3b3b3b",
+    "text": "#EEEEEE",
+    "text-secondary": "#FFF2F2",
+    "error": "#e00101",
+    "success": "#31e001",
+    "warning": "#e0cd01"
+  },
+  "ui": {
+    "AppInspector": {
+      "GraphNode": {
+        "background": "background"
+      }
+    },
+    "BigSpinner": {
+      "background": "background"
+    },
+    "BookmarkMnemonicAssigned": {
+      "background": "background"
+    },
+    "BookmarkMnemonicAvailable": {
+      "background": "background"
+    },
+    "BookmarkMnemonicCurrent": {
+      "background": "background"
+    },
+    "Button": {
+      "background": "background-secondary"
+    },
+    "Canvas": {
+      "Tooltip": {
+        "background": "background"
+      }
+    },
+    "CheckBox": {
+      "background": "background"
+    },
+    "CheckBoxMenuItem": {
+      "selectionBackground": "background-secondary",
+      "background": "background"
+    },
+    "ColorChooser": {
+      "background": "background"
+    },
+    "ComboBox": {
+      "selectionBackground": "background-secondary",
+      "background": "background",
+      "ArrowButton": {
+        "background": "background"
+      }
+    },
+    "ComboBoxButton": {
+      "background": "background"
+    },
+    "CompletionPopup": {
+      "selectionBackground": "background-secondary",
+      "Advertiser": {
+        "background": "background"
+      }
+    },
+    "ComplexPopup": {
+      "Header": {
+        "background": "background"
+      }
+    },
+    "CompilationCharts": {
+      "cpu": {
+        "background": "background"
+      },
+      "memory": {
+        "background": "background"
+      }
+    },
+    "Content": {
+      "background": "background"
+    },
+    "Counter": {
+      "background": "background"
+    },
+    "Debugger": {
+      "EvaluateExpression": {
+        "background": "background"
+      }
+    },
+    "DefaultTabs": {
+      "background": "background"
+    },
+    "Desktop": {
+      "background": "background"
+    },
+    "DesktopIcon": {
+      "background": "background"
+    },
+    "Editor": {
+      "background": "background",
+      "SearchField": {
+        "background": "background"
+      },
+      "ToolTip": {
+        "background": "background"
+      }
+    },
+    "EditorPane": {
+      "background": "background-secondary",
+      "selectionBackground": "background-secondary",
+      "inactiveBackground": "background-secondary"
+    },
+    "EditorTabs": {
+      "background": "background-secondary"
+    },
+    "FormattedTextField": {
+      "selectionBackground": "background-secondary",
+      "inactiveBackground": "background-secondary",
+      "background": "background"
+    },
+    "GotItTooltip": {
+      "background": "background"
+    },
+    "HelpBrowser": {
+      "AiEditor": {
+        "background": "background"
+      },
+      "HelpBrowserMessage": {
+        "Snippet": {
+          "MoreLines": {
+            "background": "background"
+          }
+        }
+      },
+      "UserMessage": {
+        "background": "background"
+      }
+    },
+    "Label": {
+      "background": "background"
+    },
+    "Link": {
+      "background": "background",
+      "Tag": {
+        "background": "background"
+      }
+    },
+    "List": {
+      "selectionBackground": "background-secondary",
+      "background": "background"
+    },
+    "MainMenu": {
+      "background": "background",
+      "foreground": "text",
+      "selectionForeground": "text-secondary"
+    },
+    "MainToolbar": {
+      "background": "background",
+      "Dropdown": {
+        "background": "background"
+      },
+      "Icon": {
+        "background": "background"
+      }
+    },
+    "MainWindow": {
+      "Tab": {
+        "background": "background"
+      }
+    },
+    "Menu": {
+      "selectionBackground": "background-secondary",
+      "background": "background"
+    },
+    "MenuBar": {
+      "background": "background"
+    },
+    "MenuItem": {
+      "selectionBackground": "background-secondary",
+      "background": "background"
+    },
+    "NewClass": {
+      "Panel": {
+        "background": "background"
+      },
+      "SearchField": {
+        "background": "background"
+      }
+    },
+    "NewUiOnboarding": {
+      "Dialog": {
+        "background": "background"
+      }
+    },
+    "Notification": {
+      "background": "background",
+      "MoreButton": {
+        "background": "background"
+      }
+    },
+    "OptionPane": {
+      "background": "background",
+      "errorDialog": {
+        "border": {
+          "background": "background"
+        },
+        "titlePane": {
+          "background": "background"
+        }
+      },
+      "questionDialog": {
+        "border": {
+          "background": "background"
+        },
+        "titlePane": {
+          "background": "background"
+        }
+      },
+      "warningDialog": {
+        "border": {
+          "background": "background"
+        },
+        "titlePane": {
+          "background": "background"
+        }
+      }
+    },
+    "PackageSearch": {
+      "PackageTag": {
+        "background": "background"
+      },
+      "PackageTagSelected": {
+        "background": "background"
+      },
+      "SearchResult": {
+        "background": "background",
+        "PackageTag": {
+          "background": "background"
+        }
+      }
+    },
+    "Panel": {
+      "background": "background",
+      "foreground": "text",
+      "mouseShortcutBackground": "background-secondary"
+    },
+    "ParameterInfo": {
+      "background": "background"
+    },
+    "PasswordField": {
+      "selectionBackground": "background-secondary",
+      "background": "background"
+    },
+    "Plugins": {
+      "background": "background",
+      "SearchField": {
+        "background": "background"
+      },
+      "SectionHeader": {
+        "background": "background"
+      }
+    },
+    "Popup": {
+      "background": "background",
+      "Header": {
+        "inactiveBackground": "background-secondary"
+      },
+      "Toolbar": {
+        "background": "background"
+      }
+    },
+    "PopupMenu": {
+      "background": "background"
+    },
+    "Profiler": {
+      "CpuChart": {
+        "inactiveBackground": "background-secondary",
+        "background": "background"
+      },
+      "MemoryChart": {
+        "inactiveBackground": "background-secondary",
+        "background": "background"
+      },
+      "Timer": {
+        "background": "background"
+      }
+    },
+    "ProgressBar": {
+      "selectionBackground": "background-secondary",
+      "background": "background"
+    },
+    "RadioButton": {
+      "background": "background"
+    },
+    "RadioButtonMenuItem": {
+      "selectionBackground": "background-secondary",
+      "background": "background"
+    },
+    "ScrollBar": {
+      "background": "background"
+    },
+    "ScrollPane": {
+      "background": "background"
+    },
+    "SearchEverywhere": {
+      "Advertiser": {
+        "background": "background"
+      },
+      "Header": {
+        "background": "background"
+      },
+      "SearchField": {
+        "background": "background"
+      }
+    },
+    "SearchFieldWithExtension": {
+      "background": "background"
+    },
+    "Separator": {
+      "background": "background"
+    },
+    "SidePanel": {
+      "background": "background"
+    },
+    "Slider": {
+      "background": "background"
+    },
+    "SpeedSearch": {
+      "background": "background"
+    },
+    "Spinner": {
+      "background": "background"
+    },
+    "SplitPane": {
+      "background": "background"
+    },
+    "StatusBar": {
+      "background": "background"
+    },
+    "TabbedPane": {
+      "background": "background"
+    },
+    "Table": {
+      "selectionBackground": "background-secondary",
+      "background": "background"
+    },
+    "TableHeader": {
+      "background": "background"
+    },
+    "Tag": {
+      "background": "background"
+    },
+    "TextArea": {
+      "selectionBackground": "background-secondary",
+      "background": "background"
+    },
+    "TextField": {
+      "selectionBackground": "background-secondary",
+      "background": "background"
+    },
+    "TextPane": {
+      "selectionBackground": "background-secondary",
+      "background": "background"
+    },
+    "TitlePane": {
+      "background": "background"
+    },
+    "ToggleButton": {
+      "background": "background"
+    },
+    "ToolBar": {
+      "background": "background"
+    },
+    "Toolbar": {
+      "Floating": {
+        "background": "background"
+      }
+    },
+    "ToolTip": {
+      "background": "background"
+    },
+    "Tooltip": {
+      "background": "background",
+      "Actions": {
+        "background": "background"
+      },
+      "Learning": {
+        "background": "background"
+      }
+    },
+    "ToolWindow": {
+      "Header": {
+        "inactiveBackground": "background-secondary",
+        "background": "background"
+      },
+      "HeaderCloseButton": {
+        "background": "background"
+      },
+      "Stripe": {
+        "background": "background-secondary"
+      },
+      "background": "background-secondary"
+    },
+    "Tree": {
+      "border": "background-secondary",
+      "hoverBackground": "background-secondary",
+      "hoverInactiveBackground": "background-secondary",
+      "selectionInactiveBackground": "background-selection",
+      "background": "background",
+      "foreground": "text",
+      "selectionBackground": "background-selection"
+    },
+    "UIDesigner": {
+      "Canvas": {
+        "background": "background"
+      },
+      "ColorPicker": {
+        "background": "background"
+      },
+      "Component": {
+        "background": "background"
+      },
+      "Panel": {
+        "background": "background"
+      },
+      "Placeholder": {
+        "background": "background"
+      }
+    },
+    "VersionControl": {
+      "MarkerPopup": {
+        "Toolbar": {
+          "background": "background"
+        }
+      }
+    },
+    "Viewport": {
+      "foreground": "text",
+      "background": "background"
+    },
+    "WelcomeScreen": {
+      "background": "background",
+      "Details": {
+        "background": "background"
+      },
+      "Projects": {
+        "actions": {
+          "selectionBackground": "background-secondary",
+          "background": "background"
+        }
+      },
+      "SidePanel": {
+        "background": "background"
+      }
+    },
+    "textText": "text"
+  }
+}
