@@ -6,7 +6,7 @@
     "background": "#050609",
     "background-secondary": "#141414",
     "background-selection": "#3b3b3b",
-    "text": "#EEEEEE",
+    "text": "#e7e7e7",
     "text-secondary": "#FFF2F2",
     "error": "#e00101",
     "success": "#31e001",
@@ -31,7 +31,8 @@
       "background": "background"
     },
     "Button": {
-      "background": "background-secondary"
+      "background": "background-secondary",
+      "foreground": "text"
     },
     "Canvas": {
       "Tooltip": {
@@ -42,14 +43,15 @@
       "background": "background"
     },
     "CheckBoxMenuItem": {
-      "selectionBackground": "background-secondary",
+      "selectionBackground": "text",
+      "selectionForeground": "background-secondary",
       "background": "background"
     },
     "ColorChooser": {
       "background": "background"
     },
     "ComboBox": {
-      "selectionBackground": "background-secondary",
+      "selectionBackground": "text",
       "background": "background",
       "ArrowButton": {
         "background": "background"
@@ -59,7 +61,7 @@
       "background": "background"
     },
     "CompletionPopup": {
-      "selectionBackground": "background-secondary",
+      "selectionBackground": "text",
       "Advertiser": {
         "background": "background"
       }
@@ -107,15 +109,18 @@
       }
     },
     "EditorPane": {
-      "background": "background-secondary",
-      "selectionBackground": "background-secondary",
+      "background": "background",
+      "foreground": "text",
+      "selectionBackground": "text",
+      "selectionForeground": "background-secondary",
       "inactiveBackground": "background-secondary"
     },
     "EditorTabs": {
       "background": "background-secondary"
     },
     "FormattedTextField": {
-      "selectionBackground": "background-secondary",
+      "selectionBackground": "text",
+      "selectionForeground": "background-secondary",
       "inactiveBackground": "background-secondary",
       "background": "background"
     },
@@ -147,13 +152,13 @@
       }
     },
     "List": {
-      "selectionBackground": "background-secondary",
+      "selectionBackground": "text",
+      "selectionForeground": "background-secondary",
       "background": "background"
     },
     "MainMenu": {
-      "background": "background",
-      "foreground": "text",
-      "selectionForeground": "text-secondary"
+      "selectionForeground": "text",
+      "selectionBackground": "text"
     },
     "MainToolbar": {
       "background": "background",
@@ -170,14 +175,16 @@
       }
     },
     "Menu": {
-      "selectionBackground": "background-secondary",
+      "selectionBackground": "text",
+      "selectionForeground": "background-secondary",
       "background": "background"
     },
     "MenuBar": {
       "background": "background"
     },
     "MenuItem": {
-      "selectionBackground": "background-secondary",
+      "selectionBackground": "text",
+      "selectionForeground": "background-secondary",
       "background": "background"
     },
     "NewClass": {
@@ -249,7 +256,8 @@
       "background": "background"
     },
     "PasswordField": {
-      "selectionBackground": "background-secondary",
+      "selectionBackground": "text",
+      "selectionForeground": "background-secondary",
       "background": "background"
     },
     "Plugins": {
@@ -287,14 +295,16 @@
       }
     },
     "ProgressBar": {
-      "selectionBackground": "background-secondary",
+      "selectionBackground": "text",
+      "selectionForeground": "background-secondary",
       "background": "background"
     },
     "RadioButton": {
       "background": "background"
     },
     "RadioButtonMenuItem": {
-      "selectionBackground": "background-secondary",
+      "selectionBackground": "text",
+      "selectionForeground": "background-secondary",
       "background": "background"
     },
     "ScrollBar": {
@@ -342,7 +352,8 @@
       "background": "background"
     },
     "Table": {
-      "selectionBackground": "background-secondary",
+      "selectionBackground": "text",
+      "selectionForeground": "background-secondary",
       "background": "background"
     },
     "TableHeader": {
@@ -352,15 +363,18 @@
       "background": "background"
     },
     "TextArea": {
-      "selectionBackground": "background-secondary",
+      "selectionBackground": "text",
+      "selectionForeground": "background-secondary",
       "background": "background"
     },
     "TextField": {
-      "selectionBackground": "background-secondary",
+      "selectionBackground": "text",
+      "selectionForeground": "background-secondary",
       "background": "background"
     },
     "TextPane": {
-      "selectionBackground": "background-secondary",
+      "selectionBackground": "text",
+      "selectionForeground": "background-secondary",
       "background": "background"
     },
     "TitlePane": {
@@ -409,7 +423,8 @@
       "selectionInactiveBackground": "background-selection",
       "background": "background",
       "foreground": "text",
-      "selectionBackground": "background-selection"
+      "selectionBackground": "text",
+      "selectionForeground": "background-secondary"
     },
     "UIDesigner": {
       "Canvas": {
@@ -446,7 +461,8 @@
       },
       "Projects": {
         "actions": {
-          "selectionBackground": "background-secondary",
+          "selectionBackground": "text",
+          "selectionForeground": "background-secondary",
           "background": "background"
         }
       },
