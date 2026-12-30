@@ -2,15 +2,18 @@
   "name": "Cracked theme",
   "dark": true,
   "author": "revel111",
+  "editorScheme": "/theme/Cracked.xml",
   "colors": {
-    "background": "#050609",
-    "background-secondary": "#141414",
-    "background-selection": "#3b3b3b",
-    "text": "#e7e7e7",
-    "text-secondary": "#FFF2F2",
-    "error": "#e00101",
-    "success": "#31e001",
-    "warning": "#e0cd01"
+    "background": "#0a0a0a",
+    "background-secondary": "#171717",
+    "background-sidebar": "#000000",
+    "background-hover": "#222222",
+    "background-selection": "#5a5a5a",
+    "text": "#ececec",
+    "text-secondary": "#b4b4b4",
+    "error": "#f28b82",
+    "success": "#81c995",
+    "warning": "#e6c779"
   },
   "ui": {
     "AppInspector": {
@@ -43,15 +46,15 @@
       "background": "background"
     },
     "CheckBoxMenuItem": {
-      "selectionBackground": "text",
-      "selectionForeground": "background-secondary",
+      "selectionBackground": "background-selection",
+      "selectionForeground": "text",
       "background": "background"
     },
     "ColorChooser": {
       "background": "background"
     },
     "ComboBox": {
-      "selectionBackground": "text",
+      "selectionBackground": "background-selection",
       "background": "background",
       "ArrowButton": {
         "background": "background"
@@ -61,7 +64,7 @@
       "background": "background"
     },
     "CompletionPopup": {
-      "selectionBackground": "text",
+      "selectionBackground": "background-selection",
       "Advertiser": {
         "background": "background"
       }
@@ -99,8 +102,14 @@
     "DesktopIcon": {
       "background": "background"
     },
+    "Dialog": {
+      "background": "background-secondary",
+      "foreground": "text"
+    },
     "Editor": {
       "background": "background",
+      "selectionBackground": "background-selection",
+      "selectionForeground": "text",
       "SearchField": {
         "background": "background"
       },
@@ -111,16 +120,16 @@
     "EditorPane": {
       "background": "background",
       "foreground": "text",
-      "selectionBackground": "text",
-      "selectionForeground": "background-secondary",
+      "selectionBackground": "background-selection",
+      "selectionForeground": "text",
       "inactiveBackground": "background-secondary"
     },
     "EditorTabs": {
       "background": "background-secondary"
     },
     "FormattedTextField": {
-      "selectionBackground": "text",
-      "selectionForeground": "background-secondary",
+      "selectionBackground": "background-selection",
+      "selectionForeground": "text",
       "inactiveBackground": "background-secondary",
       "background": "background"
     },
@@ -152,13 +161,13 @@
       }
     },
     "List": {
-      "selectionBackground": "text",
-      "selectionForeground": "background-secondary",
+      "selectionBackground": "background-selection",
+      "selectionForeground": "text",
       "background": "background"
     },
     "MainMenu": {
       "selectionForeground": "text",
-      "selectionBackground": "text"
+      "selectionBackground": "background-selection"
     },
     "MainToolbar": {
       "background": "background",
@@ -175,16 +184,16 @@
       }
     },
     "Menu": {
-      "selectionBackground": "text",
-      "selectionForeground": "background-secondary",
+      "selectionBackground": "background-selection",
+      "selectionForeground": "text",
       "background": "background"
     },
     "MenuBar": {
       "background": "background"
     },
     "MenuItem": {
-      "selectionBackground": "text",
-      "selectionForeground": "background-secondary",
+      "selectionBackground": "background-selection",
+      "selectionForeground": "text",
       "background": "background"
     },
     "NewClass": {
@@ -256,8 +265,8 @@
       "background": "background"
     },
     "PasswordField": {
-      "selectionBackground": "text",
-      "selectionForeground": "background-secondary",
+      "selectionBackground": "background-selection",
+      "selectionForeground": "text",
       "background": "background"
     },
     "Plugins": {
@@ -295,16 +304,16 @@
       }
     },
     "ProgressBar": {
-      "selectionBackground": "text",
-      "selectionForeground": "background-secondary",
+      "selectionBackground": "background-selection",
+      "selectionForeground": "text",
       "background": "background"
     },
     "RadioButton": {
       "background": "background"
     },
     "RadioButtonMenuItem": {
-      "selectionBackground": "text",
-      "selectionForeground": "background-secondary",
+      "selectionBackground": "background-selection",
+      "selectionForeground": "text",
       "background": "background"
     },
     "ScrollBar": {
@@ -352,8 +361,8 @@
       "background": "background"
     },
     "Table": {
-      "selectionBackground": "text",
-      "selectionForeground": "background-secondary",
+      "selectionBackground": "background-selection",
+      "selectionForeground": "text",
       "background": "background"
     },
     "TableHeader": {
@@ -363,18 +372,18 @@
       "background": "background"
     },
     "TextArea": {
-      "selectionBackground": "text",
-      "selectionForeground": "background-secondary",
+      "selectionBackground": "background-selection",
+      "selectionForeground": "text",
       "background": "background"
     },
     "TextField": {
-      "selectionBackground": "text",
-      "selectionForeground": "background-secondary",
+      "selectionBackground": "background-selection",
+      "selectionForeground": "text",
       "background": "background"
     },
     "TextPane": {
-      "selectionBackground": "text",
-      "selectionForeground": "background-secondary",
+      "selectionBackground": "background-selection",
+      "selectionForeground": "text",
       "background": "background"
     },
     "TitlePane": {
@@ -405,26 +414,27 @@
     },
     "ToolWindow": {
       "Header": {
-        "inactiveBackground": "background-secondary",
-        "background": "background"
+        "inactiveBackground": "background-sidebar",
+        "background": "background-sidebar"
       },
       "HeaderCloseButton": {
         "background": "background"
       },
       "Stripe": {
-        "background": "background-secondary"
+        "background": "background-sidebar"
       },
-      "background": "background-secondary"
+      "background": "background-sidebar"
     },
     "Tree": {
       "border": "background-secondary",
-      "hoverBackground": "background-secondary",
-      "hoverInactiveBackground": "background-secondary",
+      "hoverBackground": "background-hover",
+      "hoverInactiveBackground": "background-hover",
       "selectionInactiveBackground": "background-selection",
       "background": "background",
       "foreground": "text",
-      "selectionBackground": "text",
-      "selectionForeground": "background-secondary"
+      "errorForeground": "text",
+      "selectionBackground": "background-selection",
+      "selectionForeground": "text"
     },
     "UIDesigner": {
       "Canvas": {
@@ -461,8 +471,8 @@
       },
       "Projects": {
         "actions": {
-          "selectionBackground": "text",
-          "selectionForeground": "background-secondary",
+          "selectionBackground": "background-selection",
+          "selectionForeground": "text",
           "background": "background"
         }
       },
