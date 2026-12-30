@@ -15,6 +15,10 @@
     "success": "#81c995",
     "warning": "#e6c779"
   },
+  "icons": {
+    "/expui/general/questionDialog.svg": "/theme/icons/questionDialog.svg",
+    "/general/questionDialog.svg": "/theme/icons/questionDialog.svg"
+  },
   "ui": {
     "AppInspector": {
       "GraphNode": {
@@ -35,7 +39,25 @@
     },
     "Button": {
       "background": "background-secondary",
-      "foreground": "text"
+      "foreground": "text",
+      "focusedBorderColor": "background-selection",
+      "startBackground": "background-secondary",
+      "endBackground": "background-secondary",
+      "startBorderColor": "background-selection",
+      "endBorderColor": "background-selection",
+      "default.startBackground": "background-selection",
+      "default.endBackground": "background-selection",
+      "default.startBorderColor": "background-selection",
+      "default.endBorderColor": "background-selection",
+      "default.foreground": "text",
+      "default.focusColor": "background-selection",
+      "default.focusedBorderColor": "background-selection"
+    },
+    "Component": {
+      "focusColor": "background-selection"
+    },
+    "AlertDialog": {
+      "background": "background-secondary"
     },
     "Canvas": {
       "Tooltip": {
@@ -104,7 +126,8 @@
     },
     "Dialog": {
       "background": "background-secondary",
-      "foreground": "text"
+      "foreground": "text",
+      "borderColor": "background-selection"
     },
     "Editor": {
       "background": "background",
@@ -211,6 +234,7 @@
     },
     "Notification": {
       "background": "background",
+      "foreground": "text",
       "MoreButton": {
         "background": "background"
       }
@@ -280,6 +304,7 @@
     },
     "Popup": {
       "background": "background",
+      "borderColor": "background-secondary",
       "Header": {
         "inactiveBackground": "background-secondary"
       },
@@ -288,7 +313,9 @@
       }
     },
     "PopupMenu": {
-      "background": "background"
+      "background": "background",
+      "selectionBackground": "background-selection",
+      "selectionForeground": "text"
     },
     "Profiler": {
       "CpuChart": {
@@ -432,7 +459,7 @@
       "selectionInactiveBackground": "background-selection",
       "background": "background",
       "foreground": "text",
-      "errorForeground": "text",
+      "errorForeground": "#FFFFFF",
       "selectionBackground": "background-selection",
       "selectionForeground": "text"
     },
